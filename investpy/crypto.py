@@ -695,9 +695,9 @@ def get_crypto_information(crypto, as_json=False):
     with OHLC values, so to determine financial insights from the company which holds the specified crypto currency.
 
     Args:
-        currency_cross (:obj:`str`): name of the currency_cross to retrieve recent historical data from.
+        crypto (:obj:`str`): name of the cryptocurrency to retrieve information for.
         as_json (:obj:`bool`, optional):
-            optional argument to determine the format of the output data (:obj:`dict` or :obj:`json`).
+            return a :obj:`dict` if True or a :obj:`pandas.DataFrame` if False (default).
 
     Returns:
         :obj:`pandas.DataFrame` or :obj:`dict`- crypto_information:
